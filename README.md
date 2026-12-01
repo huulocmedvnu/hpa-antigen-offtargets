@@ -8,6 +8,8 @@ expected to stain.
 
 **Catalogue browser:** https://huulocmedvnu.github.io/hpa-antigen-offtargets/
 
+**Archived release:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24704799.svg)](https://doi.org/10.5281/zenodo.24704799)
+
 ## Main results
 
 All numbers are read from the tables in `results/`.

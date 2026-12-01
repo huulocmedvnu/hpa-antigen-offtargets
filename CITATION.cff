@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or the catalogue, please cite it as below."
 title: "HPA antigen off-target catalogue: shared antigen 8-mers predict off-target staining of Human Protein Atlas antibodies"
 version: 1.0.0
+doi: 10.5281/zenodo.24704799
 date-released: 2026-12-01
 license: MIT
 repository-code: "https://github.com/huulocmedvnu/hpa-antigen-offtargets"
