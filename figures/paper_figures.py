@@ -1,7 +1,7 @@
 """Manuscript figures. One layout pixel prints at 0.5 pt, so 16 px fonts print at 8 pt and 960 px at 169 mm.
 Colour = meaning in every figure: antigen 8-mers shared with >= 2 genes red, >= 1 gene orange, paralogues without a
 shared 8-mer blue, reversed-antigen decoy purple, target mRNA (positive control) green.
-Figure 1: study flow. Figure 2: primary test. Figure 3: dose response. Figure 4: examples. Figure 5: western blot.
+Figure 1: study flow. Figure 2: primary test. Figure 3: western blot. Figure 4: dose response. Figure 5: examples.
 Figure 6: catalogue.
 Every number is read from results/. Writes figures/figure<k>.{pdf,png}."""
 import csv
@@ -286,9 +286,9 @@ fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name="Similar mass 
 fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name="97.5th percentile of permutation null",
                          marker=dict(symbol="line-ns-open", size=16, color="#555555", line=dict(color="#555555", width=2.5))))
 fig.update_layout(showlegend=True, legend=dict(orientation="h", x=0.5, xanchor="center", y=-0.25))
-save(fig, 5, 960, 440, dict(l=230, r=20, t=50, b=120))
+save(fig, 3, 960, 440, dict(l=230, r=20, t=50, b=120))
 
-# ------------------------------------------------------------------ Figure 4: catalogue
+# ------------------------------------------------------------------ Figure 6: catalogue
 cs = {r["measure"]: int(r["value"]) for r in read("catalogue_summary.tsv")}
 cd = {r["measure"]: int(r["value"]) for r in read("catalogue_summary_decoy.tsv")}
 meas = [("antibodies_with_offtarget_expressed_where_target_absent", "Antibodies with an off-target<br>expressed where target absent"),
@@ -324,7 +324,7 @@ fig.update_layout(uniformtext=dict(minsize=14, mode="show"))
 save(fig, 6, 1060, 450, dict(l=250, r=20, t=50, b=130))
 print("figures written", n_ab, n_shared, n_disc, n_conf, cat_ab, n_wb)
 
-# ------------------------------------------------------------------ Figure 5: dose response (exploratory)
+# ------------------------------------------------------------------ Figure 4: dose response (exploratory)
 gr = read("figdata_gradient.tsv")
 kd = read("figdata_kmer_dose.tsv")
 fig = make_subplots(1, 2, horizontal_spacing=0.14, column_widths=[0.55, 0.45],
@@ -362,9 +362,9 @@ fig.update_xaxes(title_text="Shared 8-mers", tickvals=labs, ticktext=[r["shared_
 fig.update_yaxes(type="log", range=[math.log10(0.6), math.log10(16)], tickvals=[1, 2, 4, 8, 16], row=1, col=2)
 fig.update_yaxes(showline=True, linecolor=INK, linewidth=1.2, ticks="outside", tickcolor=INK, ticklen=5)
 fig.update_layout(legend=dict(orientation="h", x=0.0, xanchor="left", y=-0.28))
-save(fig, 3, 960, 440, dict(l=80, r=20, t=50, b=120))
+save(fig, 4, 960, 440, dict(l=80, r=20, t=50, b=120))
 
-# ------------------------------------------------------------------ Figure 6: examples
+# ------------------------------------------------------------------ Figure 5: examples
 ex_t = read("figdata_examples_tissues.tsv")
 ex_k = read("figdata_examples_kmers.tsv")
 names = {}
@@ -446,5 +446,5 @@ for lvl, colr in (("Low", "#E9D3BC"), ("Medium", "#C08A5B"), ("High staining", S
     fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name=lvl, marker=dict(symbol="square", size=14, color=colr)))
 fig.add_trace(go.Scatter(x=[None], y=[None], mode="markers", name="Shared 8-mer", marker=dict(symbol="square", size=14, color=GE2)))
 fig.update_layout(showlegend=True, legend=dict(orientation="h", x=0.5, xanchor="center", y=-0.05))
-save(fig, 4, 960, 820, dict(l=20, r=20, t=50, b=60))
+save(fig, 5, 960, 820, dict(l=20, r=20, t=50, b=60))
 print("figures 3 to 6 written")
