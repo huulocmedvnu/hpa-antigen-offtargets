@@ -1,0 +1,6 @@
+measure	value
+antibodies_with_offtarget_expressed_where_target_absent	589
+antibodies_raw_positive_in_such_tissue	289
+gene_tissue_pairs_raw_positive_explained	1123
+curated_detected_calls_target_mrna_absent	12684
+of_which_coincide_with_offtarget_explained_raw_positive	645

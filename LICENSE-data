@@ -1,0 +1,6 @@
+The result tables in results/, the catalogue and docs/catalogue.json are derived from data of the Human Protein Atlas
+(https://www.proteinatlas.org, version 26), which are licensed under the Creative Commons Attribution-ShareAlike 4.0
+International licence (CC BY-SA 4.0). These derived data are released under the same licence:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Attribution: Tran Thai Huu Loc, HPA antigen off-target catalogue, 2026, based on the Human Protein Atlas.

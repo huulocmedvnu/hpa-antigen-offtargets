@@ -1,0 +1,42 @@
+tissue	observations_target_absent	positive	positive_offtarget_expressed	positive_decoy_expressed
+adipose tissue	1980	99	12	12
+adrenal gland	2051	452	51	36
+appendix	2189	466	50	33
+bone marrow	3285	518	63	39
+breast	1751	235	35	21
+cerebellum	2583	641	84	48
+cerebral cortex	1730	432	49	32
+cervix	1677	197	29	24
+choroid plexus	8	7	0	0
+colon	1647	437	53	42
+duodenum	2183	596	61	40
+endometrium	2002	322	44	33
+epididymis	2438	490	54	25
+esophagus	1921	235	37	21
+fallopian tube	1800	270	30	24
+gallbladder	2083	459	49	33
+heart muscle	2102	395	44	37
+kidney	1747	515	63	36
+liver	2205	323	37	26
+lung	1764	310	32	21
+lymph node	2695	321	33	23
+ovary	2367	229	28	19
+pancreas	1968	417	55	39
+parathyroid gland	2893	470	61	31
+pituitary gland	1	1	0	0
+prostate	1768	204	27	19
+rectum	2338	598	71	44
+retina	8	8	0	0
+salivary gland	1741	232	26	17
+seminal vesicle	2288	348	32	33
+skeletal muscle	2650	461	57	41
+skin	1841	384	53	25
+small intestine	1670	417	46	40
+smooth muscle	2442	271	32	24
+spleen	2241	212	27	18
+stomach	1642	414	49	34
+testis	1171	420	51	30
+thyroid gland	2085	306	40	29
+tonsil	2605	579	63	38
+urinary bladder	1930	261	34	24
+vagina	2111	203	34	15

@@ -1,0 +1,11 @@
+{
+  "title": "HPA antigen off-target catalogue: shared antigen 8-mers predict off-target staining of Human Protein Atlas antibodies",
+  "upload_type": "software",
+  "description": "Code, result tables and catalogue for the analysis of off-target staining of Human Protein Atlas antibodies predicted by antigen 8-mers shared with other human proteins. The pipeline downloads the pinned public inputs (HPA version 26, Ensembl Compara 116, UniProt 2026_04 included) and reproduces every table byte for byte.",
+  "creators": [
+    {"name": "Tran, Thai Huu Loc", "orcid": "0009-0009-1810-010X",
+     "affiliation": "Department of Obstetrics and Gynecology, Hong Hung Hospital, Tay Ninh, Viet Nam"}
+  ],
+  "license": "MIT",
+  "keywords": ["Human Protein Atlas", "antibody specificity", "cross-reactivity", "immunohistochemistry", "biocuration"]
+}

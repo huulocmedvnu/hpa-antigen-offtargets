@@ -1,0 +1,13 @@
+split	set	n_antibodies	OR	ci_lo	ci_hi	null_median	null_hi	p_perm
+discovery	shared_ge1	158	1.754	1.148	2.732	1.314	2.132	0.1149
+discovery	shared_ge2	64	2.627	1.252	6.869	1.293	2.883	0.0430
+discovery	paralog_no_shared	293	1.526	1.139	2.071	1.326	1.968	0.2388
+discovery	reversed_antigen	75	1.599	0.850	3.184	1.305	2.436	0.2677
+discovery	ratio_ge2_vs_paralog	NA	1.773	1.100	3.324	NA	NA	NA
+discovery	target_mrna	3130	6.407	5.896	6.924	NA	NA	NA
+confirmation	shared_ge1	90	2.924	1.743	5.168	1.401	2.795	0.0190
+confirmation	shared_ge2	43	5.348	2.217	16.291	1.468	3.705	0.0100
+confirmation	paralog_no_shared	207	1.170	0.802	1.716	1.355	2.295	0.7453
+confirmation	reversed_antigen	53	1.269	0.452	2.987	1.323	2.928	0.5375
+confirmation	ratio_ge2_vs_paralog	NA	4.674	2.764	9.494	NA	NA	NA
+confirmation	target_mrna	2297	5.931	5.409	6.512	NA	NA	NA

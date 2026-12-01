@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or the catalogue, please cite it as below."
+title: "HPA antigen off-target catalogue: shared antigen 8-mers predict off-target staining of Human Protein Atlas antibodies"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/huulocmedvnu/hpa-antigen-offtargets"
+url: "https://huulocmedvnu.github.io/hpa-antigen-offtargets/"
+authors:
+  - family-names: Tran
+    given-names: Thai Huu Loc
+    orcid: "https://orcid.org/0009-0009-1810-010X"
+    affiliation: "Department of Obstetrics and Gynecology, Hong Hung Hospital, Tay Ninh, Viet Nam"
+keywords:
+  - Human Protein Atlas
+  - antibody specificity
+  - cross-reactivity
+  - immunohistochemistry
+  - biocuration

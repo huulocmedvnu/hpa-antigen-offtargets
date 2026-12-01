@@ -1,0 +1,19 @@
+[package]
+name = "hpaoff"
+version = "0.1.0"
+edition = "2021"
+description = "Off-target staining of Human Protein Atlas antibodies predicted by antigen k-mers shared with other proteins"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+flate2 = "1"
+quick-xml = "0.36"
+rayon = "1.10"
+rustc-hash = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

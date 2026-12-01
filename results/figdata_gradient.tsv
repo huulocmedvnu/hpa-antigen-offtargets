@@ -1,0 +1,10 @@
+set	bin	n_antibodies	OR	ci_lo	ci_hi
+shared_ge2	1-10	179	1.558	1.146	2.199
+shared_ge2	10-50	88	3.629	1.809	9.196
+shared_ge2	>=50	57	4.401	1.775	13.880
+paralog_no_shared	1-10	701	1.266	1.075	1.488
+paralog_no_shared	10-50	458	1.225	0.944	1.598
+paralog_no_shared	>=50	261	1.743	1.158	2.662
+reversed_antigen	1-10	199	1.363	0.987	1.874
+reversed_antigen	10-50	116	1.415	0.802	2.517
+reversed_antigen	>=50	48	1.724	0.652	4.016
